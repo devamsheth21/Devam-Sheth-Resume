@@ -1,0 +1,237 @@
+\documentclass[letterpaper,10.6pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-11pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2.5pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2.5pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-7pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+% SHADOW v6 -- Dec 5, 2026 -- review only, lives as main6.0.pdf beside main5.0.pdf
+% Built from the CURRENT Overleaf-synced main5.0.tex (remote main, Dec 5).
+% Devam confirmed Dec 5: (1) 103K+ / ~150-team numbers cleared for external use;
+% (2) $1.24M/yr saving is separate from $28K/mo and $58K/mo -- those older figures are
+% dropped as separate bullets here to avoid triple-counting; say so if they should return.
+% Still open: React not added (no evidence of React work); EE office location assumed
+% Seattle, Washington -- correct if wrong; Hallucination dates Sep-Oct 2023 assumed.
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+
+\begin{center}
+    \textbf{\Huge \scshape Devam Sheth} \\ \vspace{0pt}
+    \href{https://github.com/devamsheth21}{\raisebox{-0.05\height}\faGithub\ devamsheth21} \ $|$ \ 
+\href{https://www.linkedin.com/in/devam-sheth21/}{\raisebox{-0.05\height}\faLinkedin\ devamsheth21} \ $|$ \ 
+\href{mailto:devamsheth20@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ devamsheth20@gmail.com} \ $|$ \ 
+\href{tel:+16027687274}{\raisebox{-0.05\height}\faMobile \ 602.768.7274} \\
+\end{center}
+
+
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     SDE-AI/ML building production AI-agent platforms at Amazon: enterprise knowledge bases and multi-tenant agent control planes (Foundational AI), and LLM inference, Responsible AI / guardrails, and evaluation (Bedrock). Previously Data Scientist at Mayo Clinic (multimodal LLMs) and ML research at ASU Wu Lab (CLIP fine-tuning, peer-reviewed publication in \textit{Scientific Reports}).
+    }}
+\end{itemize}
+\vspace{-9pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+     \resumeSubheading
+    {Software Development Engineer (SDE)-AI/ML}{Feb. 2026 -- Present}
+    {Amazon Enterprise Engineering -- Foundational AI}{Seattle, Washington}
+        \resumeItemListStart
+            \resumeItem{Built Amazon's internal Bedrock knowledge base that made \textbf{1.24M documents} AI-searchable for \textbf{103K+ employees}, indexing edits in \textbf{2.6 s} (median).}
+            \resumeItem{Migrated a multi-tenant AI agent control plane (\textbf{\textasciitilde150 teams}) to dedicated AWS accounts in \textbf{6 weeks}, with zero downtime and \textbf{\textasciitilde3x faster} deploys.}
+            \resumeItem{Delivered a reproducible LLM routing experiment workflow on AWS Step Functions, replacing offline runs with an estimated \textbf{80\% less time} per iteration.}
+            \resumeItem{Shipped \textbf{13 permission-checked read APIs} 4 weeks early, letting \textbf{\textasciitilde22 teams} audit their own AI agents and knowledge bases without broad access.}
+        \resumeItemListEnd
+    \resumeSubheading
+    {Software Development Engineer (SDE)-AI/ML}{Mar. 2025 -- Feb. 2026}
+    {Amazon Web Services (AWS) -- Bedrock Data Automation}{Bellevue, Washington}
+        \resumeItemListStart
+            \resumeItem{Cut AWS spend by \textbf{\$1.24M/year} by load-testing and right-sizing an AI inference fleet (\textbf{100 to 25 tasks} per Region) and retiring an idle 45-fleet legacy stack.}
+            \resumeItem{Designed the PII-detection integration that moved a \textbf{\textasciitilde11K-jobs/day} document workflow onto a central Responsible AI service; load tests of 5 access patterns cut p99 latency \textbf{65\%} and API calls \textbf{15--24x}.}
+            \resumeItem{Fixed a connection-pooling bug in open-source geventhttpclient after mitigating its intermittent failures in a new AI service integration, cutting latency by an estimated \textbf{\textasciitilde70\%}.}
+        \resumeItemListEnd
+
+ \resumeSubheading
+      {Data Science Analyst}{June. 2024 -- Mar. 2025}
+      {Mayo Clinic (AI \& Informatics)} {Phoenix, Arizona}
+       \resumeItemListStart
+         % \resumeItem{Developed Vision-Language Models to enhance diagnostic accuracy with multi-modal medical data.}
+         \resumeItem{Fine-tuned M3D multi-modal LLM (Llama-7B) on Mayo CT datasets using distributed training (FSDP), improving report generation quality through custom loss functions and architectural enhancements.}
+         \resumeItem{Developed clinical retrieval system using ALBED-SS embeddings for natural language-based patient case matching, enabling physicians to find similar reports with configurable filters (BIRADS, similarity scores) and top-k retrieval.}
+         \resumeItem{Built custom neural architectures using domain-specific pre-trained models (MammoCLIP) and improved interpretability with 3D Grad-CAM and attention visualization}
+         % \resumeItem{Engineered multi-modal data preprocessing pipelines handling DICOM images, clinical notes, and structured EHR data for seamless model training.}
+       \resumeItemListEnd
+    \resumeSubheading
+      {Machine Learning Research Assistant}{Aug. 2023 -- May 2024}
+      {Arizona State University, Wu Lab}{Tempe, Arizona}
+      \resumeItemListStart
+        \resumeItem{Improved Brain MRI white matter segmentation with nn-Unet, achieving \textbf{0.65} mean dice score across 5 folds.}
+        \resumeItem{Integrated LLM embeddings (GPT-2, BERT) with clinical notes and fine-tuned CLIP models, improving AUC by \textbf{8\%} for Headache classification and achieving \textbf{10\%} increase in classification performance on medical data.}
+      \resumeItemListEnd
+ \resumeSubheading
+      {Machine Learning Engineer}{May 2023 -- Aug 2023}
+      {Arrow Electronics Inc. (e-Infochips)} {Ahmedabad, India}
+      \resumeItemListStart
+           % \resumeItem{Optimized low-light enhancement models, reducing MACs by\textbf{ 82\%} through Neural Architecture Search.}
+        \resumeItem{Optimized Zero-DCE low-light enhancement by converting its CNN to SqueezeNet, cutting MACs by \textbf{82\%} while preserving PSNR and SSIM.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Machine Learning Research Assistant}{May 2021 -- May 2022}
+      {Nirma University}{Ahmedabad, India}
+      \resumeItemListStart
+          \resumeItem{Developed bearing fault classification pipeline achieving \textbf{98\%} accuracy using EfficientNet CNNs with novel vibration-to-image feature engineering, FFT analysis, and transfer learning techniques.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{3pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, SQL (Postgres), JavaScript, TypeScript, HTML/CSS, R, Bash} \\
+     \textbf{ML Frameworks}{: PyTorch, HuggingFace, Llama-Index, LangChain, ONNX, Keras, TensorFlow, TensorRT, Triton Server, vLLM} \\
+     \textbf{Developer Tools}{: Git, AWS (Bedrock, Lambda, ECS, S3, DynamoDB, SageMaker), Docker, Kubernetes, Linux, Jira, Confluence} \\
+     \textbf{Libraries}{: Transformers, Diffusers, FAISS, OpenCV, Scikit-learn, Pillow, Seaborn, Pandas, NumPy, Matplotlib, OpenAI}
+    }}
+ \end{itemize}
+\vspace{-9pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+ \resumeSubheading
+      {Arizona State University}{Aug. 2022 -- May 2024}
+      {Master of Science in Computer Science, \textbf{GPA: 4.0/4.0}} {Tempe, Arizona}
+    \resumeItem{\textbf{Courses :} {Machine Learning, Natural Language Processing, Data Processing at Scale, Data Visualization}}
+    
+    \resumeSubheading
+      {Nirma University}{July. 2018 -- May 2022}
+      {Bachelor of Technology in Computer Engineering, \textbf{GPA: 7.95/10.0}}{Ahmedabad, India}
+  \resumeSubHeadingListEnd
+\vspace{4pt}
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\href{https://github.com/devamsheth21/MLLM-hallucination-evaluation} {\textbf{Hallucination Evaluation}} \faGithub $|$ \emph{LLMs, Hugging-Face, NLP, HPC Clusters, Git }}{Sep 2023 -- Oct 2023}
+        \resumeItemListStart
+            \resumeItem{Led team evaluating MLLMs (InstructBLIP, Open-Flamingo) for hallucination detection using HPC clusters and developed end-to-end pipeline with CLIP-score filtering and Llama-based Q\&A generation.}
+        \resumeItemListEnd
+      \resumeProjectHeading
+        {\textbf{Claude Code / Kiro Plugin for Obsidian} $|$ \emph{Claude Code, Kiro, Obsidian}}{2026}
+        \resumeItemListStart
+            \resumeItem{Built and published a plugin on Amazon's AI Registry for documenting work into Obsidian as you go; adopted organically by \textbf{24 builders} across Amazon.}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\vspace{4pt}
+\section{Achievements}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{\href{https://www.nature.com/articles/s41598-025-18507-8}{Published research in Nature Scientific Reports}}{ on Multi-Modal Foundation Models for Medical Imaging (2025)} \\
+     \textbf{Invited to join IEEE Eta Kappa Nu's ASU Chapter (Honors Society of IEEE)}{ in Fall 2023 } \\
+     \textbf{Graduate Fellowship Scholarship awarded}{ in Fall 2023 by Arizona State University.}
+    }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
