@@ -1,0 +1,230 @@
+% SHADOW v6 in the google.tex template -- Dec 5, 2026 -- review only
+% ONLY change vs google.tex: the Amazon section (two roles, new points Dec 5).
+% Everything else is byte-identical to google.tex from Overleaf.
+\documentclass{article}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PACKAGES
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[top=0.15in, bottom=0.1in, left=0.3in, right=0.3in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome}
+\usepackage{ragged2e}
+\usepackage{marvosym}
+\usepackage{color}
+\usepackage{verbatim}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{colorlinks,urlcolor=blue}
+
+\geometry{
+ a4paper,
+ total={210mm,257mm},
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% BEGIN DOCUMENT
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% HEADER
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+\thispagestyle{empty}
+\Large \textbf{Devam Sheth \\}
+\normalsize
+\href{https://github.com/devamsheth21}{\raisebox{-0.05\height}\faGithub\ devamsheth21} $\mid$
+\href{https://www.linkedin.com/in/devam-sheth21/}{\raisebox{-0.05\height}\faLinkedin\ devamsheth21} $\mid$
+\href{mailto:devamsheth20@gmail.com}{\raisebox{-0.05\height}\faEnvelope\ devamsheth20@gmail.com} $\mid$
+\href{tel:+16027687274}{\raisebox{-0.05\height}\faMobile\ 602.768.7274}
+\end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\vspace{-1.5em}
+\noindent\rule[1pt]{\linewidth}{0.4pt}
+{\large
+\noindent \textsc{\textbf{Work Experience}}
+}\\
+\noindent\rule[7pt]{\linewidth}{0.4pt}
+
+\vspace{-0.5em}
+
+\noindent \href{}{\textbf{Software Development Engineer (SDE)-AI/ML}} \hspace{0.5mm}@\hspace{0.5mm} \href{}{\textit{Amazon Enterprise Engineering -- Foundational AI}} \hfill \textbf{Feb. 2026}$-$\textbf{Present}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Built Amazon's internal Bedrock knowledge base that made \textbf{1.24M documents} AI-searchable for \textbf{103K+ employees}, indexing edits in \textbf{2.6 s} (median).}
+    \item{Migrated a multi-tenant AI agent control plane (\textbf{150 teams}) to dedicated AWS accounts in \textbf{6 weeks}, with zero downtime and \textbf{3x faster} deploys.}
+    \item{Delivered a reproducible LLM routing experiment workflow on AWS Step Functions, replacing offline runs with an estimated \textbf{80\% less time} per iteration.}
+    \item{Shipped \textbf{13 permission-checked read APIs} 4 weeks early, letting \textbf{22 teams} audit their own AI agents and knowledge bases without broad access.}
+\end{itemize}
+
+\noindent \href{}{\textbf{Software Development Engineer (SDE)-AI/ML}} \hspace{0.5mm}@\hspace{0.5mm} \href{https://aws.amazon.com/bedrock/bda/}{\textit{Amazon Web Services (AWS) -- Bedrock Data Automation}} \hfill \textbf{Mar. 2025}$-$\textbf{Feb. 2026}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Cut AWS spend by \textbf{\$1.24M/year} by load-testing and right-sizing an AI inference fleet (\textbf{100 to 25 tasks} per Region) and retiring an idle 45-fleet legacy stack.}
+    \item{Designed the PII-detection integration that moved a \textbf{11K-jobs/day} document workflow onto a central Responsible AI service; load tests of 5 access patterns cut p99 latency \textbf{65\%} and API calls \textbf{15--24x}.}
+    \item{Fixed a connection-pooling bug in open-source geventhttpclient after mitigating its intermittent failures in a new AI service integration, cutting latency by an estimated \textbf{70\%}.}
+\end{itemize}
+
+\noindent \href{}{\textbf{Data Science Analyst}} \hspace{0.5mm}@\hspace{0.5mm} \href{https://labs.engineering.asu.edu/banerjeelab/}{\textit{Mayo Clinic (AI \& Informatics)}} \hfill \textbf{Jun. 2024}$-$\textbf{Mar. 2025}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Fine-tuned M3D multi-modal LLM (Llama-7B) on Mayo CT datasets using distributed training (FSDP), improving report generation quality through custom loss functions and architectural enhancements.}
+    \item{Developed clinical retrieval system using pretrained embeddings for natural language-based patient case matching, enabling physicians to find similar reports with configurable filters (BIRADS, similarity scores) and top-k retrieval.}
+    \item{Built custom neural architectures using domain-specific pre-trained models (MammoCLIP) and improved interpretability with 3D Grad-CAM and attention visualization.}
+    \item{Designed and implemented distributed training pipelines using PyTorch DDP for large-scale medical imaging datasets, optimizing data loading, preprocessing, and GPU utilization.}
+\end{itemize}
+
+\noindent \href{}{\textbf{Machine Learning Research Assistant}} \hspace{0.5mm}@\hspace{0.5mm} \href{https://labs.engineering.asu.edu/wulab/}{\textit{Arizona State University, Wu Lab}} \hfill \textbf{Aug. 2023}$-$\textbf{May 2024}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Improved Brain MRI white matter segmentation with nn-Unet, achieving \textbf{0.65} mean dice score across 5 folds.}
+    \item{Engineered distributed training pipelines and custom data preprocessing for seamless multi-modal training.}
+    \item{Integrated LLM embeddings (GPT-2, BERT) with clinical notes and fine-tuned CLIP models, improving AUC by \textbf{8\%} for Headache classification and achieving \textbf{10\%} increase in classification performance on medical data.}
+\end{itemize}
+
+\noindent \href{}{\textbf{Machine Learning Engineer}} \hspace{0.5mm}@\hspace{0.5mm} \href{https://www.einfochips.com/}{\textit{Arrow Electronics Inc. (e-Infochips)}} \hfill \textbf{May 2023}$-$\textbf{Aug. 2023}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Developed and deployed YOLO-based computer vision models for object detection, improving product quality by \textbf{15\%}.}
+    \item{Optimized low-light image enhancement models reducing computational cost by \textbf{82\%} while maintaining PSNR and SSIM.}
+    \item{Optimized deep learning models for real-time inference on edge devices using distillation, quantization, and pruning.}
+\end{itemize}
+
+\noindent \href{}{\textbf{Machine Learning Research Assistant}} \hspace{0.5mm}@\hspace{0.5mm} \href{https://technology.nirmauni.ac.in/}{\textit{Nirma University}} \hfill \textbf{May 2021}$-$\textbf{May 2022}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Developed bearing fault classification pipeline achieving \textbf{98\%} accuracy using EfficientNet CNNs with novel vibration-to-image feature engineering, FFT analysis, and transfer learning techniques.}
+\end{itemize}
+
+\vspace{-0.4em}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% TECHNICAL SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\noindent\rule[1pt]{\linewidth}{0.4pt}
+{\large
+\noindent \textsc{\textbf{Technical Skills}}
+}\\
+\noindent\rule[7pt]{\linewidth}{0.4pt}
+
+\vspace{-0.5em}
+
+\noindent \textbf{Languages}: Java, Python, C/C++, SQL (Postgres), JavaScript, TypeScript, HTML/CSS, R, Bash \\
+\noindent \textbf{ML Frameworks}: PyTorch, HuggingFace, Llama-Index, LangChain, ONNX, Keras, TensorFlow, TensorRT, Triton Server \\
+\noindent \textbf{Developer Tools}: Git, AWS (Lambda, ECS, S3, DynamoDB), Docker, Kubernetes, Linux, Jira, Confluence \\
+\noindent \textbf{Libraries}: Transformers, Diffusers, FAISS, OpenCV, Scikit-learn, Pillow, Seaborn, Pandas, NumPy, Matplotlib, OpenAI
+
+\vspace{-0.4em}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \noindent\rule[1pt]{\linewidth}{0.4pt}
+% {\large
+% \noindent \textsc{\textbf{Education}}
+% }\\
+% \noindent\rule[7pt]{\linewidth}{0.4pt}
+
+% \vspace{-0.5em}
+
+% \noindent \href{https://www.asu.edu/}{\textbf{Arizona State University}} $\mid$ Master of Science in Computer Science, \textbf{GPA: 4.0/4.0} \hfill Tempe, Arizona \\
+% \textbf{Courses:} Machine Learning, Natural Language Processing, Data Processing at Scale, Data Visualization \hfill \textbf{Aug. 2022}$-$\textbf{May 2024}
+
+% \noindent \href{https://technology.nirmauni.ac.in/}{\textbf{Nirma University}} $\mid$ Bachelor of Technology in Computer Engineering, Mechanical Engineering, \textbf{GPA: 7.95/10.0} \hfill Ahmedabad, India \\
+% \hfill \textbf{Jul. 2018}$-$\textbf{May 2022}
+
+% \vspace{-0.4em}
+
+% \noindent\rule[1pt]{\linewidth}{0.4pt}
+% {\large \textsc{\textbf{Education}}} \\
+% \noindent\rule[7pt]{\linewidth}{0.4pt}
+
+% \vspace{-0.5em}
+
+% \noindent
+% \href{https://www.asu.edu/}{\textbf{Arizona State University}} \hfill Tempe, Arizona \\
+% \emph{Master of Science in Computer Science}, \textbf{GPA: 4.0/4.0} \hfill \textbf{Aug. 2022--May 2024} \\
+% \textbf{Courses:} Machine Learning, Natural Language Processing, Data Processing at Scale, Data Visualization
+
+% \vspace{-0.4em}
+
+% \noindent
+% \href{https://technology.nirmauni.ac.in/}{\textbf{Nirma University}} \hfill Ahmedabad, India \\
+% \emph{Bachelor of Technology in Engineering, Minor: Computer Engineering}, \textbf{GPA: 7.95/10.0} \hfill \textbf{Jul. 2018--May 2022}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% \vspace{-1.5em}
+\noindent\rule[1pt]{\linewidth}{0.4pt}
+{\large
+\noindent \textsc{\textbf{Education}}
+}\\
+\noindent\rule[7pt]{\linewidth}{0.4pt}
+
+
+\vspace{-0.5em}
+
+
+
+\noindent \href{https://www.asu.edu/}{\textbf{Arizona State University}} $\mid$ Master's in Computer Science $\mid$ \textbf{GPA: 4.0/4.0} \hfill Tempe, Arizona \\
+Courses: NLP, Machine Learning, Data Mining, Data Visualization, Data Processing \hfill  2022 $-$ 2024
+
+
+
+\noindent \href{https://technology.nirmauni.ac.in/}{\textbf{Nirma University}} $\mid$ B.Tech, Minor : Computer Engineering $\mid$ \textbf{GPA: 7.95/10} \hfill Ahmedabad, Gujarat \\
+Courses: DSA, OOP, DBMS, OS, ML/DL \hfill 2018 $-$ 2022
+
+
+\vspace{-0.4em}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECTS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\noindent\rule[1pt]{\linewidth}{0.4pt}
+{\large
+\noindent \textsc{\textbf{Projects}}
+}\\
+\noindent\rule[7pt]{\linewidth}{0.4pt}
+
+\vspace{-0.5em}
+
+\noindent \href{https://github.com/devamsheth21/MLLM-hallucination-evaluation}{\textbf{Hallucination Evaluation}} $\mid$ \textit{LLMs, Hugging-Face, NLP, HPC Clusters, Git}
+\begin{itemize}[noitemsep,nolistsep]
+    \item{Led team evaluating MLLMs (InstructBLIP, Open-Flamingo) for hallucination detection using HPC clusters and developed end-to-end pipeline with CLIP-score filtering and Llama-based Q\&A generation.}
+\end{itemize}
+
+\vspace{-0.4em}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ACHIEVEMENTS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\noindent\rule[1pt]{\linewidth}{0.4pt}
+{\large
+\noindent \textsc{\textbf{Achievements}}
+}\\
+\noindent\rule[7pt]{\linewidth}{0.4pt}
+
+\vspace{-0.5em}
+
+\begin{itemize}[noitemsep,nolistsep]
+    \small{\item{
+     \textbf{\href{https://www.nature.com/articles/s41598-025-18507-8}{Published research in Nature Scientific Reports}}{ on Multi-Modal Foundation Models for Medical Imaging (2024)} 
+     \item {\textbf{Invited to join IEEE Eta Kappa Nu's ASU Chapter (Honors Society of IEEE)}{ in Fall 2023 }} 
+     \item{\textbf{Graduate Fellowship Scholarship awarded}{ in Fall 2023 by Arizona State University.}
+    }}}
+\end{itemize}
+
+\end{document}
